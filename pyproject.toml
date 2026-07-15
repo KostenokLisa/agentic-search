@@ -1,0 +1,17 @@
+[project]
+name = "agentic-search"
+version = "0.1.0"
+description = "An agent that searches over a collection of documents to answer questions."
+requires-python = ">=3.10"
+dependencies = [
+    "pypdf",
+    "pypdfium2",
+    "pillow",
+    "rapidocr-onnxruntime",
+    "openai",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29,<7",
+]
